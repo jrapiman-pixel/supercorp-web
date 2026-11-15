@@ -1,0 +1,21 @@
+/* Presentación del nuevo logo en los encabezados y el pie de página. */
+.nav-logo img {
+  display: block !important;
+  object-fit: contain !important;
+  object-position: center !important;
+}
+
+.footer-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: .4rem !important;
+  border-radius: 12px !important;
+  background: #fff !important;
+}
+
+.footer-logo img {
+  display: block !important;
+  width: 220px !important;
+  height: auto !important;
+  max-width: min(220px, 55vw) !important;
+}
