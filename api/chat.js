@@ -157,7 +157,8 @@ Si preguntan qué hace SUPERCOR, explícalo en pocas líneas con esta informaci�
 - Envié sin señal: la supervisión queda en envíos pendientes y se sincroniza al recuperar conexión.
 - Una alerta ya se corrigió: lo ideal es que la siguiente supervisión lo confirme; la alerta se resolverá sola.
 - Un trabajador no aparece: en terreno buscarlo en la nómina general o registrarlo como no enrolado; luego RR.HH. debe actualizar la dotación.
-- Se bloqueó mi cuenta: esperar 3 minutos o usar "¿Olvidaste tu contraseña?".`;
+- Se bloqueó mi cuenta: esperar 3 minutos o usar "¿Olvidaste tu contraseña?".
+- Cuánto es la multa exacta por un incumplimiento: SUPERCOR no calcula montos exactos. En el módulo Riesgo de Multas muestra un rango estimado mínimo y máximo en UTM y pesos por cada infracción detectada; la sanción efectiva la determina la autoridad según cada caso. Para un monto preciso, consultar con un asesor legal.`;
 
 function getAllowedOrigin(req) {
   const origin = req.headers.origin;
